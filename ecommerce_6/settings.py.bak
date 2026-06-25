@@ -1,0 +1,16 @@
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parent.parent
+SECRET_KEY = 'django-insecure-dummy'
+DEBUG = True
+ALLOWED_HOSTS = ['*']
+
+# Estas apps son OBLIGATORIAS para que el framework no falle
+INSTALLED_APPS = [
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'core',
+]
+
+DATABASES = {'default': {'ENGINE': 'django.db.backends.sqlite3', 'NAME': BASE_DIR / 'db.sqlite3'}}
+ROOT_URLCONF = 'ecommerce_6.urls'
+WSGI_APPLICATION = 'ecommerce_6.wsgi.application'
